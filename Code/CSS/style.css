@@ -1,0 +1,61 @@
+.black-bar {
+    background-color: rgba(0, 0, 0, 1);
+    margin: 0;
+    padding: 0;
+}
+
+.clear-bar {
+    background-color: rgba(0, 0, 0, 0);
+    margin: 0;
+    padding: 0;
+}
+
+.red-bar {
+    background-color: rgba(256, 0, 0, 0.8);
+    margin: 0;
+    padding: 0;
+}
+
+.main-menu-buttons {
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+    padding: 1vh;
+}
+
+.name-list-container {
+    border: 3px;
+    border-style: groove;
+    border-color: rgba(0, 0, 0, 0.6);
+    background-color: black;
+}
+
+.container,
+.container-fluid {
+    margin: 0;
+    padding: 0;
+}
+
+.header-text {
+    margin-top: 5vh;
+    margin-bottom: 2vh;
+}
+
+.player-selection-box {
+    margin-top: 1vh;
+    background-color: antiquewhite;
+    border-style: ridge;
+    border-color: rgba(0, 0, 0, 0.4);
+}
+
+.selection-box-text {
+    margin: 0;
+    padding: 0;
+}
+
+.hypogaeumDisplayButtons {
+    border-block-width: 0px;
+    border-inline-color: rgba(0, 0, 0, 0.4);
+    border-inline-width: 1px;
+    padding: 0;
+    text-align: center;
+}
